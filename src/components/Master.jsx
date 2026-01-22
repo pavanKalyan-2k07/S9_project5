@@ -6,6 +6,7 @@ function Master() {
     const location = useLocation();
     const navigate = useNavigate();
     const [message, setMessage] = useState("");
+<<<<<<< HEAD
     
 const handleBtnclickchoice = () => { 
     if(message==="home")
@@ -29,6 +30,12 @@ const handleBtnclickchoice = () => {
             navigate("/contact", { state: { course: message } }); 
            
           
+=======
+
+
+    const handleBtnclick = () => {       
+            navigate("/home", { state: { course: message } });        
+>>>>>>> 99821591f2dcb4be4dfc023d68a2fc631faa2c0c
     };
 
     return (
@@ -53,9 +60,13 @@ const handleBtnclickchoice = () => {
 
             />
             <button onClick={handleBtnclick} class="glass-btn">Go to home</button>
+<<<<<<< HEAD
             <button onClick={handleBtnclick1} class="glass-btn">Go to About</button>
             <button onClick={handleBtnclick2} class="glass-btn">Go to Contact</button>
             <button onClick={handleBtnclickchoice} class="glass-btn">Users choice</button>
+=======
+            
+>>>>>>> 99821591f2dcb4be4dfc023d68a2fc631faa2c0c
         </>
     )
 }
